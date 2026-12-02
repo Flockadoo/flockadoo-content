@@ -29,7 +29,10 @@ Add a Markdown file to `blog/`, named `YYYY-MM-DD-short-name.md` (lower case, nu
 
 - The date in the name is the post's date. The name without `.md` is its address:
   `blog/2026-12-02-introducing-winglink.md` is at `flockadoo.ai/blog/2026-12-02-introducing-winglink`.
-- The first `# ` line is the title. The first paragraph is the summary on the blog's list.
+- The first `# ` line is the title.
+- The first image above the first `## ` section is the cover: it shows large on the post and on the blog's list.
+- The first paragraph is the lead: it shows in italic under the title and as the summary on the list.
+- Each `## ` section is numbered on the page. A line starting with `>` becomes a pull quote.
 - Images go in `images/` and are written as `![What it shows](../images/picture.png)`. Use PNG or JPG.
 - Tables, lists, code and links work. HTML in a post is not shown.
 - Files with any other name are ignored.

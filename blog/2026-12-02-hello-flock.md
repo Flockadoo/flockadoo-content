@@ -1,5 +1,7 @@
 # Hello, flock (test post)
 
+![A lime test cover with the Flockadoo bird](../images/hello-flock-cover.png)
+
 This is a test post. It checks that the blog reads Markdown from GitHub, and it will be removed before launch.
 
 ![A test image](../images/test-image.png)
